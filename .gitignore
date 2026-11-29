@@ -45,3 +45,6 @@ cv/*.docx
 .vscode/
 .idea/
 *.swp
+
+# Generated MkDocs site
+/site/
