@@ -1019,6 +1019,15 @@ We welcome community contributions, bug reports, and rule improvements.
 
 ## Documentation Index
 
+Build the searchable documentation locally from the repository root (Python 3.10+):
+
+```bash
+python -m pip install "mkdocs>=1.6,<2"
+mkdocs serve
+```
+
+For a static build, run `mkdocs build --strict`. The generated `site/` directory is not tracked. Source guides retain their relative links for GitHub; the build resolves links to repository files outside `docs/` to their public GitHub URLs.
+
 | Guide | Description |
 | :--- | :--- |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Technical architecture, data models, and component boundaries. |

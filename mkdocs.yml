@@ -1,0 +1,28 @@
+site_name: CareerForge
+site_description: Documentation for the local-first career toolkit
+repo_url: https://github.com/rafijurrahman/careerforge
+repo_name: rafijurrahman/careerforge
+edit_uri: edit/main/docs/
+theme:
+  name: mkdocs
+plugins:
+  - search
+hooks:
+  - mkdocs_hooks.py
+nav:
+  - Home: index.md
+  - Using CareerForge:
+      - ATS parser checks: ATS_SIM.md
+      - Application tracker: TRACK.md
+      - Ghost job detection: GHOST.md
+      - Salary analysis: SALARY.md
+      - Remote eligibility: ELIGIBILITY.md
+      - Interview preparation: INTERVIEW.md
+      - Cover drafts: COVER.md
+  - Architecture and privacy:
+      - Privacy model: PRIVACY_MODEL.md
+      - Architecture: ARCHITECTURE.md
+  - Contributor guides:
+      - Adding a scraper: ADDING_A_SCRAPER.md
+      - Linguistic standards: anti_ai_standards.md
+      - Research foundations: RESEARCH.md
